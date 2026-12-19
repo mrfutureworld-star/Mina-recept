@@ -116,7 +116,6 @@
 <div class="container">
     <input type="search" id="searchInput" class="search-input" placeholder="Sök recept eller ingrediens...">
     <div class="recipe-grid" id="recipeGrid"></div>
-    <button type="button" class="dropzone" id="btnImportBottom">📄 Tryck här för att importera recept från PDF</button>
 </div>
 
 <!-- Visa recept -->
@@ -348,11 +347,6 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('searchInput').addEventListener('input', render);
     document.getElementById('btnNew').addEventListener('click', function() { openEdit(null); });
     document.getElementById('btnImportOpen').addEventListener('click', function() {
-        document.getElementById('importStatus').textContent = '';
-        document.getElementById('pdfFileInput').value = '';
-        openEl('importOverlay');
-    });
-    document.getElementById('btnImportBottom').addEventListener('click', function() {
         document.getElementById('importStatus').textContent = '';
         document.getElementById('pdfFileInput').value = '';
         openEl('importOverlay');
